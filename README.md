@@ -1,6 +1,6 @@
 # snippet_library
 
-主に競プロで使うためのもの  
+競技プログラミング用ファイル  
 VS Codeのスニペットもある  
 
 ---
@@ -17,7 +17,7 @@ VS Codeのスニペットもある
 | BIT区間加算 | [bit_range.rb](ruby/src/data/bit_range.rb) | [bit_range.md](ruby/docs/data/bit_range.md) |
 | BIT二次元 | [bit2d.rb](ruby/src/data/bit2d.rb) | [bit2d.md](ruby/docs/data/bit2d.md) |
 | 順序付き多重集合 | [sorted_multiset.rb](ruby/src/data/sorted_multiset.rb) | [sorted_multiset.md](ruby/docs/data/sorted_multiset.md) |
-| ろりは | [rolling_hash.rb](ruby/src/data/rolling_hash.rb) | [rolling_hash.md](ruby/docs/data/rolling_hash.md) |
+| ローリングハッシュ | [rolling_hash.rb](ruby/src/data/rolling_hash.rb) | [rolling_hash.md](ruby/docs/data/rolling_hash.md) |
 
 ### graph
 
